@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<a href="{{ url_for('main.add_post') }}" class="add-post-btn">Add Post</a>
+<ul class="post-list">
+{% for post in posts %}
+  <li class="post-item">
+    <b>{{ post.title }}</b> - {{ post.content }}
+    <a href="{{ url_for('main.edit_post', id=post.id) }}" class="edit-btn">Edit</a>
+    <a href="{{ url_for('main.delete_post', id=post.id) }}" class="delete-btn">Delete</a>
+  </li>
+{% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Flask Migrations
+migrations/
+
+# Instance folder (Flask secret configs)
+instance/
+*.env
+
+# SQLite database (agar use ho to)
+*.db
+*.sqlite3
+
+# Pytest cache
+.pytest_cache/
+
+# Docker
+*.log
+*.pid
+docker-compose.override.yml
+*.env 
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
